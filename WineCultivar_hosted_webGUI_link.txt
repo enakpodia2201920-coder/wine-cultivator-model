@@ -1,0 +1,6 @@
+Name: NNEJI JOSEPH
+Matric Number: 22CD032166
+Machine Learning Algorithm Used: Support Vector Machine (SVM)
+Model Persistence Method Used: Joblib
+Live URL of Hosted Application: 
+GitHub Repository Link: 
